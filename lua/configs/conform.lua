@@ -5,6 +5,9 @@ local options = {
     html = { "prettier" },
     javascript = { "prettier" },
     typescript = { "prettier" },
+    json = { "prettier" },
+    javascriptreact = { "prettier" }, -- JSX
+    typescriptreact = { "prettier" }, -- TSX
   },
 
   format_on_save = {
